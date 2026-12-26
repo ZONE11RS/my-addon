@@ -1,0 +1,8 @@
+{
+  "name": "zone-engine",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio-without-node-native": "^0.20.2"
+  }
+}
